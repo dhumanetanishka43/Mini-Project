@@ -1,1 +1,11 @@
+#Dance Class Management System
 
+#1 Stakeholder Identification
+
+|Sr.No. | Stakeholder | Role and Responsibility |
+|-------|-------------|-------------------------|
+
+| 1 | Student | Regisyter and enrolls in dance class |
+| 2 | Instructor | Teaches dance and m arks attendance |
+| 3 | Administration | Manages student,classes and registartions|
+| 4 | Academy owner | Monitors overall academy activities |
