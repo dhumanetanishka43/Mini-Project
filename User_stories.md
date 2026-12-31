@@ -12,6 +12,6 @@ As a Student,I want to log in ,so that i can access my dashboard.
 As a visitor,I want to view dance classes,so that i can choose a suitable class.
 
 ######user-4:- Enroll in dance class
-as a student,i want to enroll in dance class,so that i can learn dance.
+As a student,i want to enroll in dance class,so that i can learn dance.
 
 #######user-5:- Mark attendance
